@@ -1,0 +1,8 @@
+def calculate(a,b):
+    print(f"addition={a+b}")
+    print(f"substraction={a-b}")
+    print(f"Divition={a/b}")
+    print(f"Multiplication={a*b}")
+calculate(13,12)
+
+def greeting(Student_Name,subject,Time):
